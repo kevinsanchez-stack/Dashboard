@@ -1,239 +1,438 @@
-Principaux
-sujets de challenge client liés à l’IA
-1.
-Accélération, productivité et time‑to‑delivery
-Les
-clients attendent de l’IA qu’elle permette de produire plus vite et à plus
-grande échelle, notamment sur :
-Des livrables lourds (cahiers de
-     recettes, scénarios de test),
-Des contextes contraints en
-     délais,
-Des environnements complexes ou
-     peu connus.
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Strategy | Dark Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --dark-bg: #050505;
+            --accent-red: #B91C1C; /* Rouge foncé */
+            --card-bg: #0F0F0F;
+            --text-gray: #A1A1AA;
+        }
 
-     → L’IA est perçue comme un levier clé de tenue des délais et de montée en
-     charge.
-2.
-Automatisation et optimisation des opérations
-Un fort
-enjeu porte sur l’automatisation de processus métiers et projet, en particulier
-:
-Workflows dans l’écosystème
-     Microsoft,
-Dashboards de pilotage projet,
-Optimisation des processus
-     internes et clients,
-Planification, suivi et
-     coordination des activités.
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--dark-bg);
+            color: #FFFFFF;
+            overflow-x: hidden;
+        }
 
-     → L’IA est attendue comme un outil d’efficacité opérationnelle et de
-     pilotage.
-3. Avant‑vente,
-propositions et valeur business
-Les
-clients challengent les équipes sur leur capacité à :
-Produire des propositions
-     commerciales plus impactantes,
-Adresser des contextes complexes
-     (ex. déploiements globaux, roll‑outs, SAP),
-Intégrer l’IA dans les phases
-     d’idéation et de structuration des offres.
-4.
-Expérience décisionnelle et communication exécutive
-Un besoin
-récurrent concerne la mise en forme et la lisibilité pour le top management :
-Visualisations claires et
-     réalistes,
-Dashboards, parcours, scénarios,
-Formats innovants au‑delà des
-     PPT traditionnels.
+        /* Effet de lueur rouge en arrière-plan */
+        .red-glow {
+            position: fixed;
+            top: -10%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(185, 28, 28, 0.15) 0%, rgba(0,0,0,0) 70%);
+            z-index: -1;
+            filter: blur(60px);
+        }
 
-     → L’IA et le vibe coding sont vus comme des moyens de mieux embarquer les
-     décideurs.
-5.
-Maturité IA, esprit critique et éthique
-Les
-clients utilisent eux‑mêmes de plus en plus l’IA et attendent des équipes :
-Une maîtrise réelle des outils,
-une capacité de challenge et de
-     recul critique,
-une attention forte à l’éthique,
-     aux données et à la qualité des prompts.
+        /* Navigation Style */
+        .tab-trigger {
+            cursor: pointer;
+            padding: 1rem 1.5rem;
+            border-bottom: 2px solid transparent;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            text-transform: uppercase;
+            font-weight: 800;
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            color: var(--text-gray);
+        }
 
-     → Le rôle du consultant évolue vers celui de tiers de confiance et
-     d’éclaireur sur l’IA.
-6.
-Exploration, benchmark et projection future
-Enfin,
-certains challenges portent sur :
-La compréhension de processus
-     métiers d’autres organisations,
-L’usage de l’IA pour se projeter
-     rapidement sur de nouveaux sujets,
-Les questions stratégiques :
-     quel sera l’apport réel de l’IA demain dans les opérations ?
- 
-Types
-de missions citées & clients mentionnés
-1)
-Missions SI / ERP & déploiements de solutions
-Plusieurs
-réponses décrivent des missions très “run & build” autour de grands
-systèmes d’information et de leurs déploiements :
-Implémentations /
-     transformations ERP (ex. “AMOA projet ERP”, “implementation SAP”).
-Déploiements/roll-out et
-     localisation dans des contextes internationaux (ex. “projet de déploiement
-     GOLD”, “optimisation des travaux de Roll-out et localisation”).
-Des sujets autour d’outils
-     d’entreprise (SAP explicitement cité ; Coupa mentionné ailleurs dans le
-     fichier mais ici la mission côté “propositions commerciales LVMH Beauty
-     COUPA” est rattachée à l’effort commercial/projet).
-Clients
-explicitement cités dans cette catégorie : Picard, Enedis, LVMH Beauty, Tiffany
-& Co.
- 
-2) Télécoms : marketing, churn, supply chain
-& pilotage
-Churn / marketing (ex. “Conduite
-     du Churn (Marketing - La Poste Mobile)”).
-Supply Chain (ex. “Conduite de
-     projet Supply Chain (DOPCS - Bouygues Telecom)”).
-Lancement d’offres &
-     dashboarding (ex. “dashboarding pour Orange France”).
-Clients
-explicitement cités : La Poste Mobile, Bouygues Telecom, Orange France.
- 
-3)
-Secteur public / défense : production & outillage
-Une
-réponse mentionne un cas concret de production/outillage lié à la recette :
-“Production des cahiers de
-     recette” et “outillage de la recette” pour le Ministère des Armées.
- 
-4)
-Transport / secteur public local : pilotage & services
-Une
-mission de pilotage et chefferie de projet est citée sur un périmètre transport
-/ services :
-“UGAP - Pilotage marché… / IDFM
-     Relations Voyageurs… & IDFM Services en gare, déploiement de la
-     plateforme de gestion des objets trouvés”.
-Clients/organisations
-explicitement cités : UGAP, IDFM Relations Voyageurs, IDFM Services en gare.
- 
-5) Cas
-isolés / autres missions citées
-On trouve
-également :
-AMI (Implementation Anaplan).
-Yoplait (mention très courte,
-     sans détail).
-MAASA - SINEMA Tracabilité des
-     animaux - Product OWNER (mission produit/traçabilité).
-“Plan de formation et
-     accompagnement au changement, amélioration continue sur outil” 
-Hôpital de Blois. (sans détail)
-M6 (TV Network) : Automation of program metadata completion
- 
-6) Plusieurs répondants indiquent “pas de projet IA”
-=> Ecart de maturité / d’adoption : des missions sont bien menées, mais l’IA
-n’est pas toujours intégrée (ou pas déclarée) dans les projets
- 
- 
-Cas
-d’usages internes & pratiques IA déployées
-1. Gains
-de productivité individuels sur les outils bureautiques
-Un socle
-très répandu d’usages concerne l’augmentation directe de la productivité
-personnelle, notamment via Copilot et outils équivalents :
-Rédaction de mails et de comptes
-     rendus,
-Production et mise en forme de
-     documents Word,
-Création de tableaux et formules
-     Excel complexes,
-Analyse et exploitation
-     d’extractions de données,
-Amélioration de la qualité
-     rédactionnelle et de la synthèse.
-L’IA est
-ici utilisée comme un assistant quotidien, avec des bénéfices immédiats en
-temps et en qualité.
- 
-2.
-Automatisation de tâches récurrentes & pilotage
-Plusieurs
-réponses témoignent de la mise en place d’automatisations plus structurées :
-Automatisation de comptes rendus
-     à partir de transcripts de réunions,
-Gestion du staffing et du
-     pilotage d’équipe,
-Workflows automatisés dans
-     l’écosystème Microsoft (Outlook, Teams, PowerPoint),
-PMO augmentée : détection de
-     réunions, génération automatique de supports, suivi du remplissage, mails
-     d’invitation et de relance.
-Ces
-usages positionnent l’IA comme un levier d’industrialisation et de
-fiabilisation du pilotage.
- 
-3. Agents
-et assistants spécialisés
-Certains
-répondants vont plus loin avec des agents dédiés ou assistants spécialisés :
-Agent de réponse aux questions
-     sur un cahier des charges client,
-Proposal assistant / RFP
-     assistant,
-Agent de recrutement,
-Agent de planification de
-     réunions,
-Agent de suivi long terme avec
-     mémoire (Teams, Outlook),
-Agent d’analyse d’exigences pour
-     la réponse à propales.
- 
-4.
-Analyse, synthèse et traitement de l’information
-L’IA est
-également utilisée comme outil cognitif :
-Analyse de documents et de CDC
-     clients,
-Rédaction de synthèses,
-Aide à la recherche
-     documentaire,
-Analyse d’incidents,
-Appui au codage plus rapide.
-On
-observe un usage croissant de l’IA pour comprendre, structurer et restituer
-l’information complexe.
- 
-5.
-Visualisation, présentations et vibe coding
-Plusieurs
-pratiques relèvent de la mise en valeur visuelle et narrative :
-Dashboarding visuel,
-Création de parcours clients,
-Présentations d’offres
-     enrichies,
-Usage du vibe coding pour
-     produire rapidement des supports plus engageants.
-L’IA est
-perçue comme un accélérateur de qualité perçue dans les livrables.
- 
-6. Bonnes
-pratiques et signaux de maturité
-Certaines
-réponses mettent en évidence des bonnes pratiques méthodologiques :
-Utilisation intensive de Copilot
-     sur les outils standards,
-Méfiance vis‑à‑vis des agents
-     quand la valeur n’est pas claire,
-Pratique avancée de prompt
-     engineering (faire générer un bon prompt avant de l’exécuter).
-Cela
-montre une montée en maturité progressive, avec discernement sur ce qui apporte
-(ou non) de la valeur.
+        .tab-trigger.active {
+            color: var(--accent-red);
+            border-bottom-color: var(--accent-red);
+            background: linear-gradient(to top, rgba(185, 28, 28, 0.1), transparent);
+        }
+
+        /* Accordion Style */
+        .accordion-header {
+            background: var(--card-bg);
+            border: 1px solid #1A1A1A;
+            transition: all 0.3s ease;
+        }
+
+        .accordion-header:hover {
+            border-color: var(--accent-red);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(0, 1, 0, 1);
+            background: #0A0A0A;
+        }
+
+        .accordion-content.open {
+            max-height: 2000px; /* Grande valeur pour le déroulé */
+            transition: max-height 1s ease-in-out;
+        }
+
+        .rotate-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .open .rotate-icon {
+            transform: rotate(180deg);
+            color: var(--accent-red);
+        }
+
+        .image-overlay {
+            background: linear-gradient(to bottom, transparent, var(--dark-bg));
+        }
+
+        .red-line {
+            height: 4px;
+            width: 50px;
+            background-color: var(--accent-red);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="red-glow"></div>
+
+    <header class="pt-16 pb-12 px-6 max-w-6xl mx-auto border-b border-white/5">
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter mb-4">
+            INTELLIGENCE <span class="text-red-700">ARTIFICIELLE</span>
+        </h1>
+        <p class="text-zinc-500 max-w-2xl text-lg font-light">
+            Analyse stratégique des enjeux clients, des typologies de missions et des cas d'usages internes.
+        </p>
+
+        <nav class="flex space-x-8 mt-12 overflow-x-auto whitespace-nowrap pb-2">
+            <div onclick="switchTab('tab1')" id="nav-tab1" class="tab-trigger active">01. Challenges</div>
+            <div onclick="switchTab('tab2')" id="nav-tab2" class="tab-trigger">02. Missions</div>
+            <div onclick="switchTab('tab3')" id="nav-tab3" class="tab-trigger">03. Usages Internes</div>
+        </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-16">
+
+        <div id="tab1" class="tab-content block">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-4">
+                    <div class="sticky top-32">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800" alt="IA" class="rounded-xl shadow-2xl border border-white/10 grayscale hover:grayscale-0 transition duration-700">
+                        <h2 class="text-2xl font-bold mt-6 uppercase">Principaux sujets de challenge client liés à l’IA</h2>
+                    </div>
+                </div>
+                <div class="lg:col-span-8 space-y-4">
+                    <div class="accordion-item shadow-2xl">
+                        <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                            <span class="text-lg font-bold">1. Accélération, productivité et time‑to‑delivery</span>
+                            <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-8 text-zinc-400 space-y-4 border-x border-b border-white/5">
+                                <p>Les clients attendent de l’IA qu’elle permette de produire plus vite et à plus grande échelle, notamment sur :</p>
+                                <ul class="list-none space-y-2">
+                                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-red-700 mr-3"></span> Des livrables lourds (cahiers de recettes, scénarios de test),</li>
+                                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-red-700 mr-3"></span> Des contextes contraints en délais,</li>
+                                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-red-700 mr-3"></span> Des environnements complexes ou peu connus.</li>
+                                </ul>
+                                <div class="bg-red-950/20 p-4 border-l-2 border-red-700 italic text-white text-sm">
+                                    → L’IA est perçue comme un levier clé de tenue des délais et de montée en charge.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                            <span class="text-lg font-bold">2. Automatisation et optimisation des opérations</span>
+                            <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-8 text-zinc-400 space-y-4 border-x border-b border-white/5">
+                                <p>Un fort enjeu porte sur l’automatisation de processus métiers et projet, en particulier :</p>
+                                <ul class="list-none space-y-2">
+                                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-red-700 mr-3"></span> Workflows dans l’écosystème Microsoft,</li>
+                                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-red-700 mr-3"></span> Dashboards de pilotage projet,</li>
+                                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-red-700 mr-3"></span> Optimisation des processus internes et clients,</li>
+                                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-red-700 mr-3"></span> Planification, suivi et coordination des activités.</li>
+                                </ul>
+                                <div class="bg-red-950/20 p-4 border-l-2 border-red-700 italic text-white text-sm">
+                                    → L’IA est attendue comme un outil d’efficacité opérationnelle et de pilotage.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                            <span class="text-lg font-bold">3. Avant‑vente, propositions et valeur business</span>
+                            <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-8 text-zinc-400 space-y-4 border-x border-b border-white/5">
+                                <p>Les clients challengent les équipes sur leur capacité à :</p>
+                                <ul class="list-none space-y-2">
+                                    <li>• Produire des propositions commerciales plus impactantes,</li>
+                                    <li>• Adresser des contextes complexes (ex. déploiements globaux, roll‑outs, SAP),</li>
+                                    <li>• Intégrer l’IA dans les phases d’idéation et de structuration des offres.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                            <span class="text-lg font-bold">4. Expérience décisionnelle et communication exécutive</span>
+                            <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-8 text-zinc-400 space-y-4 border-x border-b border-white/5">
+                                <p>Un besoin récurrent concerne la mise en forme et la lisibilité pour le top management :</p>
+                                <ul class="list-none space-y-2 text-white">
+                                    <li>- Visualisations claires et réalistes,</li>
+                                    <li>- Dashboards, parcours, scénarios,</li>
+                                    <li>- Formats innovants au‑delà des PPT traditionnels.</li>
+                                </ul>
+                                <div class="bg-red-950/20 p-4 border-l-2 border-red-700 italic text-white text-sm">
+                                    → L’IA et le vibe coding sont vus comme des moyens de mieux embarquer les décideurs.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                            <span class="text-lg font-bold">5. Maturité IA, esprit critique et éthique</span>
+                            <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-8 text-zinc-400 space-y-4 border-x border-b border-white/5">
+                                <p>Les clients utilisent eux‑mêmes de plus en plus l’IA et attendent des équipes :</p>
+                                <ul class="list-none space-y-2">
+                                    <li>• Une maîtrise réelle des outils,</li>
+                                    <li>• une capacité de challenge et de recul critique,</li>
+                                    <li>• une attention forte à l’éthique, aux données et à la qualité des prompts.</li>
+                                </ul>
+                                <div class="bg-red-950/20 p-4 border-l-2 border-red-700 italic text-white text-sm">
+                                    → Le rôle du consultant évolue vers celui de tiers de confiance et d’éclaireur sur l’IA.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                            <span class="text-lg font-bold">6. Exploration, benchmark et projection future</span>
+                            <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-8 text-zinc-400 space-y-4 border-x border-b border-white/5">
+                                <ul class="list-none space-y-2">
+                                    <li>• La compréhension de processus métiers d’autres organisations,</li>
+                                    <li>• L’usage de l’IA pour se projeter rapidement sur de nouveaux sujets,</li>
+                                    <li>• Les questions stratégiques : quel sera l’apport réel de l’IA demain dans les opérations ?</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="tab2" class="tab-content hidden">
+            <div class="mb-12">
+                <div class="red-line"></div>
+                <h2 class="text-3xl font-bold uppercase mb-8">Types de missions citées & clients mentionnés</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="accordion-item shadow-2xl">
+                    <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-8 text-left border-l-4 border-l-red-800">
+                        <span class="text-xl font-bold">1) Missions SI / ERP & déploiements de solutions</span>
+                        <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-8 bg-zinc-900/50">
+                            <p class="mb-4">Plusieurs réponses décrivent des missions très “run & build” autour de grands systèmes d’information et de leurs déploiements :</p>
+                            <ul class="list-disc ml-6 space-y-2 text-zinc-400">
+                                <li>Implémentations / transformations ERP (ex. “AMOA projet ERP”, “implementation SAP”).</li>
+                                <li>Déploiements/roll-out et localisation dans des contextes internationaux (ex. “projet de déploiement GOLD”, “optimisation des travaux de Roll-out et localisation”).</li>
+                                <li>Des sujets autour d’outils d’entreprise (SAP explicitement cité ; Coupa mentionné ailleurs dans le fichier mais ici la mission côté “propositions commerciales LVMH Beauty COUPA” est rattachée à l’effort commercial/projet).</li>
+                            </ul>
+                            <div class="mt-6 flex flex-wrap gap-2">
+                                <span class="bg-zinc-800 px-3 py-1 text-xs text-red-500 font-bold border border-red-900/50">PICARD</span>
+                                <span class="bg-zinc-800 px-3 py-1 text-xs text-red-500 font-bold border border-red-900/50">ENEDIS</span>
+                                <span class="bg-zinc-800 px-3 py-1 text-xs text-red-500 font-bold border border-red-900/50">LVMH BEAUTY</span>
+                                <span class="bg-zinc-800 px-3 py-1 text-xs text-red-500 font-bold border border-red-900/50">TIFFANY & CO.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item shadow-2xl">
+                    <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-8 text-left border-l-4 border-l-red-800">
+                        <span class="text-xl font-bold">2) Télécoms : marketing, churn, supply chain & pilotage</span>
+                        <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-8 bg-zinc-900/50">
+                            <ul class="list-disc ml-6 space-y-2 text-zinc-400">
+                                <li>Churn / marketing (ex. “Conduite du Churn (Marketing - La Poste Mobile)”).</li>
+                                <li>Supply Chain (ex. “Conduite de projet Supply Chain (DOPCS - Bouygues Telecom)”).</li>
+                                <li>Lancement d’offres & dashboarding (ex. “dashboarding pour Orange France”).</li>
+                            </ul>
+                            <div class="mt-6 flex flex-wrap gap-2">
+                                <span class="bg-zinc-800 px-3 py-1 text-xs text-white">LA POSTE MOBILE</span>
+                                <span class="bg-zinc-800 px-3 py-1 text-xs text-white">BOUYGUES TELECOM</span>
+                                <span class="bg-zinc-800 px-3 py-1 text-xs text-white">ORANGE FRANCE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="accordion-item">
+                        <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                            <span class="font-bold">3) Secteur public / défense</span>
+                            <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-6 text-sm text-zinc-500 italic">
+                                “Production des cahiers de recette” et “outillage de la recette” pour le Ministère des Armées.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left">
+                            <span class="font-bold">4) Transport / local</span>
+                            <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-6 text-sm text-zinc-500 italic">
+                                UGAP, IDFM Relations Voyageurs & IDFM Services en gare.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 bg-red-900/10 border border-red-900/30 rounded">
+                    <span class="text-red-600 font-bold uppercase text-xs tracking-widest block mb-2">Note Stratégique</span>
+                    <p class="text-sm">Plusieurs répondants indiquent “pas de projet IA” => Ecart de maturité / d’adoption : des missions sont bien menées, mais l’IA n’est pas toujours intégrée.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="tab3" class="tab-content hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="accordion-item">
+                    <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left border-t-2 border-t-red-700">
+                        <span class="text-lg font-bold">1. Gains de productivité individuels</span>
+                        <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-8 text-zinc-400 space-y-4">
+                            <ul class="list-none space-y-2">
+                                <li>- Rédaction de mails et de comptes rendus,</li>
+                                <li>- Production et mise en forme de documents Word,</li>
+                                <li>- Création de tableaux et formules Excel complexes,</li>
+                                <li>- Analyse et exploitation d’extractions de données,</li>
+                                <li>- Amélioration de la qualité rédactionnelle et de la synthèse.</li>
+                            </ul>
+                            <p class="text-white text-xs opacity-50">L’IA est ici utilisée comme un assistant quotidien.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left border-t-2 border-t-red-700">
+                        <span class="text-lg font-bold">2. Automatisation récurrente</span>
+                        <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-8 text-zinc-400 space-y-4">
+                            <ul class="list-none space-y-2">
+                                <li>- Automatisation via transcripts de réunions,</li>
+                                <li>- Gestion du staffing et pilotage d’équipe,</li>
+                                <li>- Workflows (Outlook, Teams, PowerPoint),</li>
+                                <li>- <strong>PMO augmentée :</strong> détection de réunions, génération automatique de supports, relance.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button onclick="toggleAccordion(this)" class="accordion-header w-full flex justify-between items-center p-6 text-left border-t-2 border-t-red-700">
+                        <span class="text-lg font-bold">3. Agents et assistants spécialisés</span>
+                        <svg class="rotate-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="p-8 text-zinc-400 space-y-4">
+                            <ul class="grid grid-cols-1 gap-2">
+                                <li>• Agent de réponse CDC client</li>
+                                <li>• Proposal assistant / RFP assistant</li>
+                                <li>• Agent de recrutement / Planification</li>
+                                <li>• Agent de suivi long terme (Teams, Outlook)</li>
+                                <li>• Agent d’analyse d’exigences</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-zinc-900/20 p-8 border border-white/5 rounded-xl">
+                    <h3 class="text-red-700 font-black mb-4 uppercase tracking-widest">Signaux de maturité</h3>
+                    <div class="space-y-4 text-sm text-zinc-400">
+                        <p><span class="text-white">Analyse & Information :</span> L’IA utilisée comme outil cognitif (Analyse CDC, synthèses, recherche doc, appui au codage).</p>
+                        <p><span class="text-white">Visualisation :</span> Dashboarding visuel, parcours clients, vibe coding pour livrables engageants.</p>
+                        <p><span class="text-white">Bonnes pratiques :</span> Utilisation intensive de Copilot, méfiance vis-à-vis des agents sans valeur, pratique avancée de prompt engineering.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="py-20 border-t border-white/5 text-center">
+        <div class="red-line mx-auto"></div>
+        <p class="text-xs uppercase tracking-widest opacity-30">Strategic AI Visualization &copy; 2026</p>
+    </footer>
+
+    <script>
+        function switchTab(tabId) {
+            // Cacher tous les contenus
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.add('hidden'));
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('block'));
+            
+            // Afficher le bon
+            document.getElementById(tabId).classList.remove('hidden');
+            document.getElementById(tabId).classList.add('block');
+
+            // Update Nav
+            document.querySelectorAll('.tab-trigger').forEach(nav => nav.classList.remove('active'));
+            document.getElementById('nav-' + tabId).classList.add('active');
+        }
+
+        function toggleAccordion(btn) {
+            const content = btn.nextElementSibling;
+            const parent = btn.parentElement;
+
+            // Fermer les autres (optionnel, si vous voulez un seul ouvert à la fois)
+            // document.querySelectorAll('.accordion-content').forEach(c => {
+            //     if(c !== content) { c.classList.remove('open'); c.parentElement.classList.remove('open'); }
+            // });
+
+            content.classList.toggle('open');
+            parent.classList.toggle('open');
+        }
+
+        // Ouvrir le premier accordion par défaut
+        window.onload = () => {
+            document.querySelector('.accordion-content').classList.add('open');
+            document.querySelector('.accordion-item').classList.add('open');
+        };
+    </script>
+</body>
+</html>
