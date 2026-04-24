@@ -1,0 +1,239 @@
+Principaux
+sujets de challenge client liés à l’IA
+1.
+Accélération, productivité et time‑to‑delivery
+Les
+clients attendent de l’IA qu’elle permette de produire plus vite et à plus
+grande échelle, notamment sur :
+Des livrables lourds (cahiers de
+     recettes, scénarios de test),
+Des contextes contraints en
+     délais,
+Des environnements complexes ou
+     peu connus.
+
+     → L’IA est perçue comme un levier clé de tenue des délais et de montée en
+     charge.
+2.
+Automatisation et optimisation des opérations
+Un fort
+enjeu porte sur l’automatisation de processus métiers et projet, en particulier
+:
+Workflows dans l’écosystème
+     Microsoft,
+Dashboards de pilotage projet,
+Optimisation des processus
+     internes et clients,
+Planification, suivi et
+     coordination des activités.
+
+     → L’IA est attendue comme un outil d’efficacité opérationnelle et de
+     pilotage.
+3. Avant‑vente,
+propositions et valeur business
+Les
+clients challengent les équipes sur leur capacité à :
+Produire des propositions
+     commerciales plus impactantes,
+Adresser des contextes complexes
+     (ex. déploiements globaux, roll‑outs, SAP),
+Intégrer l’IA dans les phases
+     d’idéation et de structuration des offres.
+4.
+Expérience décisionnelle et communication exécutive
+Un besoin
+récurrent concerne la mise en forme et la lisibilité pour le top management :
+Visualisations claires et
+     réalistes,
+Dashboards, parcours, scénarios,
+Formats innovants au‑delà des
+     PPT traditionnels.
+
+     → L’IA et le vibe coding sont vus comme des moyens de mieux embarquer les
+     décideurs.
+5.
+Maturité IA, esprit critique et éthique
+Les
+clients utilisent eux‑mêmes de plus en plus l’IA et attendent des équipes :
+Une maîtrise réelle des outils,
+une capacité de challenge et de
+     recul critique,
+une attention forte à l’éthique,
+     aux données et à la qualité des prompts.
+
+     → Le rôle du consultant évolue vers celui de tiers de confiance et
+     d’éclaireur sur l’IA.
+6.
+Exploration, benchmark et projection future
+Enfin,
+certains challenges portent sur :
+La compréhension de processus
+     métiers d’autres organisations,
+L’usage de l’IA pour se projeter
+     rapidement sur de nouveaux sujets,
+Les questions stratégiques :
+     quel sera l’apport réel de l’IA demain dans les opérations ?
+ 
+Types
+de missions citées & clients mentionnés
+1)
+Missions SI / ERP & déploiements de solutions
+Plusieurs
+réponses décrivent des missions très “run & build” autour de grands
+systèmes d’information et de leurs déploiements :
+Implémentations /
+     transformations ERP (ex. “AMOA projet ERP”, “implementation SAP”).
+Déploiements/roll-out et
+     localisation dans des contextes internationaux (ex. “projet de déploiement
+     GOLD”, “optimisation des travaux de Roll-out et localisation”).
+Des sujets autour d’outils
+     d’entreprise (SAP explicitement cité ; Coupa mentionné ailleurs dans le
+     fichier mais ici la mission côté “propositions commerciales LVMH Beauty
+     COUPA” est rattachée à l’effort commercial/projet).
+Clients
+explicitement cités dans cette catégorie : Picard, Enedis, LVMH Beauty, Tiffany
+& Co.
+ 
+2) Télécoms : marketing, churn, supply chain
+& pilotage
+Churn / marketing (ex. “Conduite
+     du Churn (Marketing - La Poste Mobile)”).
+Supply Chain (ex. “Conduite de
+     projet Supply Chain (DOPCS - Bouygues Telecom)”).
+Lancement d’offres &
+     dashboarding (ex. “dashboarding pour Orange France”).
+Clients
+explicitement cités : La Poste Mobile, Bouygues Telecom, Orange France.
+ 
+3)
+Secteur public / défense : production & outillage
+Une
+réponse mentionne un cas concret de production/outillage lié à la recette :
+“Production des cahiers de
+     recette” et “outillage de la recette” pour le Ministère des Armées.
+ 
+4)
+Transport / secteur public local : pilotage & services
+Une
+mission de pilotage et chefferie de projet est citée sur un périmètre transport
+/ services :
+“UGAP - Pilotage marché… / IDFM
+     Relations Voyageurs… & IDFM Services en gare, déploiement de la
+     plateforme de gestion des objets trouvés”.
+Clients/organisations
+explicitement cités : UGAP, IDFM Relations Voyageurs, IDFM Services en gare.
+ 
+5) Cas
+isolés / autres missions citées
+On trouve
+également :
+AMI (Implementation Anaplan).
+Yoplait (mention très courte,
+     sans détail).
+MAASA - SINEMA Tracabilité des
+     animaux - Product OWNER (mission produit/traçabilité).
+“Plan de formation et
+     accompagnement au changement, amélioration continue sur outil” 
+Hôpital de Blois. (sans détail)
+M6 (TV Network) : Automation of program metadata completion
+ 
+6) Plusieurs répondants indiquent “pas de projet IA”
+=> Ecart de maturité / d’adoption : des missions sont bien menées, mais l’IA
+n’est pas toujours intégrée (ou pas déclarée) dans les projets
+ 
+ 
+Cas
+d’usages internes & pratiques IA déployées
+1. Gains
+de productivité individuels sur les outils bureautiques
+Un socle
+très répandu d’usages concerne l’augmentation directe de la productivité
+personnelle, notamment via Copilot et outils équivalents :
+Rédaction de mails et de comptes
+     rendus,
+Production et mise en forme de
+     documents Word,
+Création de tableaux et formules
+     Excel complexes,
+Analyse et exploitation
+     d’extractions de données,
+Amélioration de la qualité
+     rédactionnelle et de la synthèse.
+L’IA est
+ici utilisée comme un assistant quotidien, avec des bénéfices immédiats en
+temps et en qualité.
+ 
+2.
+Automatisation de tâches récurrentes & pilotage
+Plusieurs
+réponses témoignent de la mise en place d’automatisations plus structurées :
+Automatisation de comptes rendus
+     à partir de transcripts de réunions,
+Gestion du staffing et du
+     pilotage d’équipe,
+Workflows automatisés dans
+     l’écosystème Microsoft (Outlook, Teams, PowerPoint),
+PMO augmentée : détection de
+     réunions, génération automatique de supports, suivi du remplissage, mails
+     d’invitation et de relance.
+Ces
+usages positionnent l’IA comme un levier d’industrialisation et de
+fiabilisation du pilotage.
+ 
+3. Agents
+et assistants spécialisés
+Certains
+répondants vont plus loin avec des agents dédiés ou assistants spécialisés :
+Agent de réponse aux questions
+     sur un cahier des charges client,
+Proposal assistant / RFP
+     assistant,
+Agent de recrutement,
+Agent de planification de
+     réunions,
+Agent de suivi long terme avec
+     mémoire (Teams, Outlook),
+Agent d’analyse d’exigences pour
+     la réponse à propales.
+ 
+4.
+Analyse, synthèse et traitement de l’information
+L’IA est
+également utilisée comme outil cognitif :
+Analyse de documents et de CDC
+     clients,
+Rédaction de synthèses,
+Aide à la recherche
+     documentaire,
+Analyse d’incidents,
+Appui au codage plus rapide.
+On
+observe un usage croissant de l’IA pour comprendre, structurer et restituer
+l’information complexe.
+ 
+5.
+Visualisation, présentations et vibe coding
+Plusieurs
+pratiques relèvent de la mise en valeur visuelle et narrative :
+Dashboarding visuel,
+Création de parcours clients,
+Présentations d’offres
+     enrichies,
+Usage du vibe coding pour
+     produire rapidement des supports plus engageants.
+L’IA est
+perçue comme un accélérateur de qualité perçue dans les livrables.
+ 
+6. Bonnes
+pratiques et signaux de maturité
+Certaines
+réponses mettent en évidence des bonnes pratiques méthodologiques :
+Utilisation intensive de Copilot
+     sur les outils standards,
+Méfiance vis‑à‑vis des agents
+     quand la valeur n’est pas claire,
+Pratique avancée de prompt
+     engineering (faire générer un bon prompt avant de l’exécuter).
+Cela
+montre une montée en maturité progressive, avec discernement sur ce qui apporte
+(ou non) de la valeur.
